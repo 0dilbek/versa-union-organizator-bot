@@ -38,3 +38,4 @@ Admin arizalarni qabul qilishi uchun avval botga `/start` yuborgan bo'lishi kera
    **Mening arizam** bo'limi faol ariza yo'qligini ko'rsatadi va yangi ariza
    yuborish mumkin bo'ladi.
 # versa-union-organizator-bot
+# versa-union-organizator-bot
